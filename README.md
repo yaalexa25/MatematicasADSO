@@ -1,4 +1,4 @@
-# OVA Matemáticas aplicadas al ADSO – Ficha 3176246
+# OVA Matemáticas aplicadas al ADSO – 
 
 Sitio estático para GitHub Pages. No requiere backend ni instalación.
 
